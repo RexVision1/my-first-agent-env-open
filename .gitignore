@@ -1,0 +1,60 @@
+# Environment and local dependencies
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.log
+
+# SSH and cryptographic material
+.ssh/
+**/.ssh/
+*.pem
+*.key
+*.keystore
+*.jks
+*.p12
+*.pfx
+
+# Databases and dumps
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql
+*.bak
+
+# Packet captures
+*.pcap
+*.pcapng
+*.cap
+
+# Audio and video media
+*.wav
+*.mp3
+*.mp4
+*.ogg
+*.flac
+*.aac
+*.m4a
+
+# Transcripts and datasets
+*transcript*
+*dataset*
+datasets/
+**/datasets/**
+
+# Archives and generated output
+*.zip
+*.tar
+*.gz
+output/
+showcase-artifacts/
+api-artifacts/
+mvp-sandbox*/
+planner-sandbox*/
+gated-sandbox*/

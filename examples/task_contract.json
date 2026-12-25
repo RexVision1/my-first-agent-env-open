@@ -1,0 +1,9 @@
+{
+  "task_id": "demo-001",
+  "goal": "Verify report and test log files",
+  "required_evidence": ["report", "test_log"],
+  "files": {
+    "report": "output/report.txt",
+    "test_log": "output/test-log.txt"
+  }
+}
